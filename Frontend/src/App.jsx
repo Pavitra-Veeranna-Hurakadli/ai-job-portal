@@ -1,11 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-
-import Home from "./pages/Home";
-import Jobs from "./pages/Jobs";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import Dashboard from "./pages/Dashboard";
-import ResumeAnalyzer from "./pages/ResumeAnalyzer";
+import Home from "./Pages/Home";
+import Jobs from "./Pages/Jobs";
+import Login from "./Pages/Login";
+import Register from "./Pages/Register";
+import Dashboard from "./Pages/Dashboard";
+import ResumeAnalyzer from "./Pages/ResumeAnalyzer";
 
 function App() {
   return (
